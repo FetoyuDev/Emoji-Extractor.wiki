@@ -1,6 +1,3 @@
-# Emoji Extractor
-Emoji Extractor é uma ferramenta simples que eu criei para extrair e baixar emojis customizados de qualquer servidor do Discord, essa ferramenta consegue extrair e baixar emojis estáticos e animados
-
 # Aviso
 - **Essa ferramenta requer o curl instalado, caso contrário, não irá funcionar**
 - **Mas para sua sorte, eu irei te mostrar como instalar o curl em diferentes distros**
